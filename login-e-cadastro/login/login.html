@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../login/login.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <header class="hero">
+    <nav>
+      <a class="voltar" href="../../html/index.html">Voltar ao Início</a>
+    </nav>
+  </header>
+
+  <main class="principal">
+
+    <section class="primeira-caixa">
+      <div class="logo">
+        <img src="../../img/logo.png" alt="">
+        <h2 class="marca">Avas<span>tos</span></h2>
+      </div>
+      <div class="infos">
+        <p class="azul">SUA SAÚDE, EM UM SÓ LUGAR</p>
+        <h1>Bom ter você <span class="azul"> de volta. </span></h1>
+        <p>Acesse sua área para acompanhar seus atebdimentos e solicitações.</p>
+      </div>
+      <div class="parte-baixo">
+        <p class="p-abaixo">SAÚDE ACESSÍVEL • CUIDADO CONTÍNUO</p>
+      </div>
+    </section>
+    <br><br>
+
+    <section class="segunda-caixa">
+      <div class="caixa-cima">
+        <p>ACESSO DO PACIENTE</p>
+        <h2>Entre na sua conta.</h2>
+        <p>Informe seus dados de acesso.</p>
+      </div>
+    
+    <form>
+      <div class="inputs">
+        <div class="cpf-e-email">
+          <label for="cpfeemail">E-mail</label>
+          <input type="text" id="cpfeemail" name="cpf-e-email" placeholder="Digite seu E-mail" >
+          <p id="resultMessage"></p>
+        </div>
+
+        <div class="senha">
+          <label for="idsenha">Senha</label>
+          <input type="password" id="idsenha" name="senha" placeholder="Sua senha" >
+          <p id="passwordMessage"></p>
+        </div>
+
+        <div class="esqueci-minha-senha">
+          <p>Esqueci minha senha</p>
+        </div>
+
+        <div class="btn">
+          <button type="submit" class="btn-button">Entrar</button>
+        </div>
+
+        <div class="cadastro">
+          <p >Ainda não tem conta? <a href="../cadastro/cadastro.html"><span class="azul">Criar cadastro</span></a></p>
+        </div>
+      </div>
+    </form>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p class="direitos-reservados">© 2026 Avastos. Todos os direitos reservados</p>
+    <p>Juntos por uma vida melhor.</p>
+  </footer>
+
+  <script src="login.js"></script>
+</body>
+
+</html>

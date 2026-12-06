@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avastos | Agendamento</title>
+    <link rel="stylesheet" href="../css/agendar.css">
+    <script src="https://kit.fontawesome.com/b5b8108e4e.js" crossorigin="anonymous"></script>
+    <script src="../js/agendar.js" defer></script>
+  </head>
+
+  <body>
+    <header class="hero">
+      <div class="logo">
+        <img src="../img/logo.png" alt="">
+        <h2 class="marca">Avas<span class="azul">tos</span></h2>
+      </div>
+
+
+
+
+<nav class="navegacao">
+    <a class="decoration" href="../index.html">Início</a>
+    <a class="decoration" href="servicos.html">Serviços</a>
+    <a class="decoration" href="suporte.html">Suporte</a>
+    <a class="decoration" href="agendar.html">Agendar</a>
+    <a class="decoration" href="consultas.html">Minhas Consultas</a>
+</nav>
+
+<div class="btns-botoes">
+    <a href="../login-e-cadastro/login/login.html">
+        Entrar
+    </a>
+
+    <a href="../login-e-cadastro/cadastro/cadastro.html">
+        Criar cadastro
+    </a>
+</div>
+
+
+    </header>
+
+
+    <main class="principal">
+     <section class="separar">
+
+      <section class="superior-do-site">
+        <div class="parte-de-cima">
+          <p>AVASTOS/AGENDAMENTO</p>
+          <p class="azul-um">ÁREA DO PACIENTE <img src="../img/circulo.png" alt=""> NOVO ACESSO </p>
+        </div>
+
+        <div class="parte-de-baixo">
+          <h1 class="azul">Vamos cuidar da sua saúde.</h1>
+
+          <p>Preencha as informações abaixo para solicitar um agendamento.</p>
+        </div>
+      </section>
+
+      <section class="primeira-caixa">
+        <div class="Novo-agendamento">
+          <div class="parte-cima">
+            <img src="../img/icone-calendario.png" alt="">
+            <h2>Novo agendamento</h2>
+            <p>Campos com * são obrigatórios</p>
+          </div>
+
+          <form novalidate>
+          <div class="labels">
+            <div class="tipo-de-agendamento">
+                <div class="titulo">
+                  <label class="atendimento" for="idagendamento">Tipo de atendimento*</label>
+                </div>
+              <select class="selecao-servico" name="agendamento" id="idagendamento">
+                <option value="">Selecione um serviço</option>
+                <option value="clinica-geral">Clínica geral</option>
+                <option value="pediatria">Pediatria</option>
+                <option value="ginecologia">Ginecologia</option>
+                <option value="vacinacao">Vacinação</option>
+                <option value="exames">Exames</option>
+                <option value="odontologia">Odontologia</option>
+              </select>
+              <p id="agendamentoMessage"></p>
+            </div>
+
+            <div class="unidade-de-saude">
+                <div class="titulo">
+                  <label class="unidades" for="idunidade">Unidade de saúde*</label>
+                </div>
+              <select class="unidadi" name="unidade" id="idunidade">
+                <option value="">Selecione uma unidade</option>
+                <option value="ubs-centro">UBS Centro</option>
+                <option value="UBS-Jardim-das-flores">UBS Jardim das Flores</option>
+                <option value="UBS-Vila-Nova">UBS Vila Nova</option>
+                <option value="UBS-Parque-Esperança">UBS Parque Esperança</option>
+              </select>
+              <p id="unidadeMessage"></p>
+            </div>
+
+            <div class="data">
+            
+                  <label for="iddata">Data desejada*</label>
+            
+              <input type="date" id="iddata" required>
+              <p id="dataMessage"></p>
+            </div>
+
+            <div class="horario-preferencial">
+                
+                  <label class="horarios" for="idhorario">Horário preferencial</label>
+               
+              <select class="horariu" name="horario" id="idhorario">
+                <option value="08:00">08:00</option>
+                <option value="09:00">09:00</option>
+                <option value="10:00">10:00</option>
+                <option value="13:00">13:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+              </select>
+              <p id="horarioMessage"></p>
+            </div>
+          </div>
+            <div class="motivo-ou-observacoes">
+              <label for="idmotivo">Motivo ou observações</label>
+              <textarea name="motivo" id="idmotivo" placeholder="Conte breveamente o motivo do atendimento (opcional)" maxlength="1000"></textarea>
+              <p id="motivoMessage"></p>
+            </div>
+
+            <div class="check">
+              <label for="idcheck">
+                <input type="checkbox" name="confirmacao" id="idcheck" required>Confirmo que todos os dados informados estão corretos.
+              </label>
+              <p id="checkMessage"></p>
+            </div>
+    
+            
+            <div class="ultimo-da-primeira-caixa">
+              <p>Este protocolo não envia dados para uma unidade do SUS.</p>
+              <button type="submit" class="btn-button">Solicitar Agendamento<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
+            </div>
+          </form>
+          
+        </div>
+      </section>
+     </section>
+      <section class="segunda-caixa">
+        <img src="../img/Vector-agendar.png" alt="">
+        <h2>Antes de agendar</h2>
+        <p>Confira os dados antes de enviar a solicitação. <br> Leve para a consulta os seguintes documentos:</p>
+
+        <ul>
+          <li class="informar">CPF ou Cartão Nacional de Saúde (CNS)</li>
+          <li class="informar">Data de nascimento</li>
+          <li class="informar">Unidade de referência, se souber</li>
+        </ul>
+        <p class="p-com-efeito">Em caso de urgência, procure uma UPA ou ligue 192 (SAMU).</p>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="parte-um">
+
+        <div class="parte-um-rodape">
+          <h2 class="azul"><img class="hexagono" src="../img/hexagono.png" alt="">Avastos</h2>
+          <p>Cuidar de você é a nossa certeza.<br>Tecnologia, clínica e pessoas unidas<br>por uma saúde melhor</p>
+        </div>
+
+        <div class="footer-redes-socias">
+          <h2 class="azul">NOS ACOMPANHE</h2>
+          <div class="social">
+            <a class="sociais" href="#"><img src="../img/nos-acompanhe/instagram.png" alt=""></a>
+            <a class="sociais" href="#"><img src="../img/nos-acompanhe/email.png" alt=""></a>
+            <a class="sociais" href="#"><img src="../img/nos-acompanhe/facebook.png" alt=""></a>
+            <a class="sociais" href="#"><img src="../img/nos-acompanhe/youtube.png" alt=""></a>
+          </div>
+        </div>
+      </div>
+
+        <ul>
+          <h2 class="azul">Acesso Rápido</h2>
+          <li class="seila">Início<i class="fa-solid fa-arrow-right-long"></i></li>
+          <li class="seila">Serviços<i class="fa-solid fa-arrow-right-long"></i></li>
+          <li class="seila">Meus Compromissos<i class="fa-solid fa-arrow-right-long"></i></li>
+          <li class="seila">Fazer cadastro<i class="fa-solid fa-arrow-right-long"></i></li>
+        </ul>
+
+        <ul>
+          <h2 class="azul">Suporte</h2>
+          <li class="seila">Fale Conosco<i class="fa-solid fa-arrow-right-long"></i></li>
+          <li class="seila">Perguntas frequentes<i class="fa-solid fa-arrow-right-long"></i></li>
+          <li class="seila">Ajuda<i class="fa-solid fa-arrow-right-long"></i></li>
+        </ul>
+      
+      <div class="direitos-reservados">
+        <p>© 2026 Avastos. Todos os direitos reservados</p>
+        <p>Juntos por uma vida melhor.</p>
+      </div>
+
+    </footer>
+    
+  </body>
+</html>
