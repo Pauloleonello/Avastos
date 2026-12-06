@@ -324,3 +324,45 @@ body{
   padding-top: 6px;
   padding: 10px;
 }
+
+
+
+
+
+
+
+
+.btns-botoes {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btns-botoes a {
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Botão "Entrar" discreto e legível */
+.btns-botoes a:first-child {
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.btns-botoes a:first-child:hover {
+    border-color: #00e5c3;
+    color: #00e5c3;
+}
+
+/* Botão "Criar cadastro" em destaque (igual ao "Agendar Atendimento") */
+.btns-botoes a:last-child {
+    background-color: #00e5c3;
+    color: #071210;
+}
+
+.btns-botoes a:last-child:hover {
+    opacity: 0.85;
+}
